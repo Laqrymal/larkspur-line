@@ -1,0 +1,111 @@
+<section id="signals" class="nl-section nl-signals" aria-labelledby="nl-radio-title">
+  <div class="nl-width">
+    <div class="nl-stationline"><span>Beyond Bellweather</span><span>Signal cabin B</span></div>
+    <div class="nl-radio-layout">
+      <div class="nl-intro">
+        <p class="nl-kicker"><i class="nl-beacon" aria-hidden="true"></i> Night working</p>
+        <h2 class="nl-heading" id="nl-radio-title">Someone is<br>on the wire.</h2>
+        <p>The attendant has left his receiver on the table. Through the speaker comes the soft clink of teaspoons. The dining car closed three hours ago.</p>
+        <p class="nl-handnote">If both trains call, let the second one speak first.</p>
+      </div>
+      <div>
+        <div class="nl-radio" role="group" aria-label="Signal cabin medium-wave receiver">
+          <i class="nl-screw nl-screw-tl" aria-hidden="true"></i><i class="nl-screw nl-screw-tr" aria-hidden="true"></i><i class="nl-screw nl-screw-bl" aria-hidden="true"></i><i class="nl-screw nl-screw-br" aria-hidden="true"></i>
+          <div class="nl-radio-brand"><span>Line receiver</span><b>L · L</b><span>Series IV</span></div>
+          <div class="nl-radio-dial" aria-hidden="true">
+            <div class="nl-dial-numbers"><span>700</span><span>800</span><span>900</span><span>1000</span><span>1100</span><span>1200</span></div>
+            <div class="nl-dial-ticks"></div><i class="nl-needle"></i>
+          </div>
+          <div class="nl-radio-deck">
+            <div class="nl-speaker" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="nl-radio-knob" aria-hidden="true"><i></i></div>
+          </div>
+          <div class="nl-tuner">
+            <label for="nl-frequency">Tune receiver</label><output id="nl-frequency-out" for="nl-frequency">760 kHz</output>
+            <input id="nl-frequency" type="range" min="700" max="1200" step="10" value="760" aria-describedby="nl-radio-instruction">
+          </div>
+        </div>
+        <div class="nl-receiver-notes"><p id="nl-radio-instruction" class="nl-desk-hint">Slide the dial, or set it to a pencilled frequency.</p><button class="ll-sound nl-receiver-audio" type="button" aria-pressed="false" aria-label="Turn railway sound on"><svg aria-hidden="true"><use href="#ll-audio"></use></svg><span>Sound off</span></button></div>
+        <div class="nl-presets" role="group" aria-label="Frequencies in the attendant's notebook">
+          <button type="button" data-nl-freq="810">810 kHz</button><button type="button" data-nl-freq="930">930 kHz</button><button type="button" data-nl-freq="1110">1110 kHz</button>
+        </div>
+      </div>
+    </div>
+    <div class="nl-radio-message" role="status" aria-live="polite" aria-atomic="true"><span id="nl-channel">Open channel</span><p id="nl-transmission">A low hiss. Somewhere beneath it, a spoon goes round and round a cup.</p></div>
+  </div>
+</section>
+
+<section id="inspection" class="nl-section nl-inspection" aria-labelledby="nl-inspection-title">
+  <div class="nl-width">
+    <div class="nl-stationline"><span>Conductor’s office</span><span>Carriage C</span></div>
+    <div class="nl-manifest-layout">
+      <div class="nl-intro"><p class="nl-kicker">Berth inspection</p><h2 id="nl-inspection-title" class="nl-heading">One berth<br>too many.</h2><p>Four beds. Four names. A fifth cup, still hot, on the floor by the door.</p><p>Select a berth to check its ticket. There is another sheet beneath the original.</p></div>
+      <div class="nl-folio">
+        <div class="nl-ledger" id="nl-ledger">
+          <div class="nl-binder" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="nl-ledger-mark"><span>L.L.R.</span><span id="nl-copy-number">FORM 14 / ORIGINAL</span></div>
+          <h3>Sleeping-car register</h3>
+          <div class="nl-ledger-date"><span>Through service</span><span>Night inspection</span></div>
+          <div class="nl-col-labels" aria-hidden="true"><span>Berth</span><span>Ticket holder</span><span>Punch</span></div>
+          <div class="nl-rows" role="group" aria-label="Berths to inspect">
+            <button type="button" data-nl-berth="0" aria-pressed="true"><span>C / 1</span><span>A. Vale</span><i class="nl-punch" aria-hidden="true"></i></button>
+            <button type="button" data-nl-berth="1" aria-pressed="false"><span>C / 2</span><span>P. Finch</span><i class="nl-punch" aria-hidden="true"></i></button>
+            <button type="button" data-nl-berth="2" aria-pressed="false"><span>C / 3</span><span>E. Bell</span><i class="nl-punch" aria-hidden="true"></i></button>
+            <button type="button" data-nl-berth="3" aria-pressed="false"><span>C / 4</span><span data-nl-name>Unreserved</span><i class="nl-punch" aria-hidden="true"></i></button>
+          </div>
+          <div class="nl-ledger-foot"><span>Checked by</span><i>H. March</i></div>
+        </div>
+        <div class="nl-folio-controls"><button type="button" id="nl-carbon-toggle" class="nl-button" aria-pressed="false" aria-controls="nl-ledger">Lift the top sheet</button><span class="nl-copy-hint">2 sheets attached</span></div>
+      </div>
+    </div>
+    <div class="nl-inspection-note" aria-live="polite" aria-atomic="true"><span>Inspector’s pencil</span><p id="nl-berth-note">C / 1. One clean punch. A little alpine soil on the blanket.</p><button type="button" id="nl-keep-slip" class="nl-button" hidden>Pocket the duplicate slip</button></div>
+  </div>
+</section>
+
+<section id="crossing" class="nl-section nl-crossing" aria-labelledby="nl-crossing-title">
+  <div class="nl-width">
+    <div class="nl-stationline"><span>Unscheduled stop</span><span>Platform opposite</span></div>
+    <div class="nl-crossing-head"><div><p class="nl-kicker">Outside the carriage</p><h2 id="nl-crossing-title" class="nl-heading">Do not wave back.</h2></div><p>Across the rails stands another sleeper. In every lit window, someone has stopped what they were doing.</p></div>
+  </div>
+  <div class="nl-platform" id="nl-platform">
+    <div class="nl-platform-photo" aria-hidden="true"></div><div class="nl-lantern" aria-hidden="true"></div>
+    <div class="nl-viewcorners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="nl-lens-label" aria-hidden="true"><span>INSPECTION LAMP</span><b>LL / 04</b></div>
+    <button class="nl-target nl-target-near" type="button" data-nl-target="near" aria-label="Examine the near compartment"><span>01</span></button>
+    <button class="nl-target nl-target-signal" type="button" data-nl-target="signal" aria-label="Examine the red signal"><span>02</span></button>
+    <button class="nl-target nl-target-window" type="button" data-nl-target="window" aria-label="Examine the far window"><span>03</span></button>
+  </div>
+  <div class="nl-width">
+    <div class="nl-lamp-controls"><span>Aim the lantern</span><div class="nl-aim-buttons" role="group" aria-label="Lantern positions"><button type="button" data-nl-target="near" aria-pressed="false">01 &nbsp; Left</button><button type="button" data-nl-target="signal" aria-pressed="false">02 &nbsp; Middle</button><button type="button" data-nl-target="window" aria-pressed="false">03 &nbsp; Right</button></div></div>
+    <div class="nl-platform-note" aria-live="polite" aria-atomic="true"><span id="nl-object-label">From the footboard</span><p id="nl-object-detail">The station bell rings once. Not a single face turns towards it.</p></div>
+  </div>
+</section>
+
+<section id="terminus" class="nl-section nl-terminus" aria-labelledby="nl-end-title">
+  <div class="nl-film-reel">
+  <div class="nl-terminal-scene">
+    <div class="nl-terminal-still" role="img" aria-label="An impossibly tall inspector stoops under the last lamp in an empty sleeper corridor."></div>
+    <div class="nl-reverse-still" role="img" aria-label="At the compartment glass, the inspector's face presses against the wire. His long fingers lie flat on the pane."></div>
+    <div class="nl-terminal-caption"><span>Carriage C</span><span>Door at the end of the passage</span></div>
+    <div class="nl-terminal-title"><p class="nl-kicker">The last inspection</p><h2 id="nl-end-title" class="nl-heading">Tickets, please.</h2></div>
+    <div class="nl-glass-title"><p class="nl-kicker">Your compartment</p><p>There was no sound<br>between the two knocks.</p></div>
+  </div>
+  </div>
+  <div class="nl-last-car nl-width">
+    <div class="nl-final-narration"><p>You hear the ticket punch before you see his hand. A small, efficient sound, like a tooth dropping into a glass.</p><p>The man in the peaked cap turns sideways to come through your door. His shadow stays in the passage.</p><blockquote>“Just the one of you, then?”</blockquote></div>
+    <div class="nl-decision" id="nl-decision">
+      <p class="nl-kicker">At your compartment door</p>
+      <div class="nl-choices" role="group" aria-label="Answer the inspector">
+        <button type="button" data-nl-ending="fare"><span>Hand over your ticket</span><i aria-hidden="true">↗</i></button>
+        <button type="button" data-nl-ending="quiet"><span>Stay perfectly still</span><i aria-hidden="true">↗</i></button>
+        <button type="button" data-nl-ending="relief" hidden><span>Knock the guard’s reply</span><i aria-hidden="true">↗</i></button>
+      </div>
+      <p id="nl-secret-hint">Something he has not asked for might also answer him.</p>
+    </div>
+    <div class="nl-ending" id="nl-ending" hidden tabindex="-1">
+      <p class="nl-kicker" id="nl-ending-number"></p><h3 id="nl-ending-title"></h3><p id="nl-ending-line1"></p><p id="nl-ending-line2"></p>
+      <div class="nl-ending-actions"><button class="nl-button" type="button" id="nl-reconsider">Try another answer</button><button class="nl-button" type="button" id="nl-replay">Travel again from Valewick</button></div>
+    </div>
+  </div>
+  <div class="nl-end-credit"><span>The Larkspur Line</span><i aria-hidden="true"></i><span>End of service</span></div>
+</section>

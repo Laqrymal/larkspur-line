@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173e34">
+  <meta name="description" content="Travel the Larkspur Line, an independent alpine railway between Valewick and Bellweather. Explore the route and reserve your passage.">
+  <title>The Larkspur Line — Alpine Railway Company</title>
+  <link rel="icon" href="assets/emblem.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/InstrumentSerif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="railway.css">
+  <link rel="stylesheet" href="journey.css">
+  <link rel="stylesheet" href="night.css">
+  <script defer src="zh-hant.js"></script>
+  <script defer src="language.js"></script>
+  <script defer src="railway.js"></script>
+  <script defer src="journey.js"></script>
+  <script defer src="night.js"></script>
+</head>
+<body id="top">
+  <a class="ll-skip" href="#main">Skip to main content</a>
+  <svg class="ll-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="ll-wheel" viewBox="0 0 82 46">
+      <g fill="currentColor"><path d="M0 7h30l6 5H6zM6 15h26l3 4H12zM13 22h19l3 4H19zM82 7H52l-6 5h30zM76 15H50l-3 4h23zM69 22H50l-3 4h16z"/></g>
+      <g fill="none" stroke="currentColor"><circle cx="41" cy="22" r="15" stroke-width="3"/><circle cx="41" cy="22" r="11" stroke-width="1.5"/><path d="M41 12v20m-9-10h18m-15-7 13 14m0-14-14 14" stroke-width="1.6"/><path d="m29 40 5-5m19 5-5-5m-20 7h26" stroke-width="2"/></g>
+      <circle cx="41" cy="22" r="3.5" fill="currentColor"/>
+    </symbol>
+    <symbol id="ll-ticket" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55" d="M3 6h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4zM15.5 7.5v1m0 3v1m0 3v1"/></symbol>
+    <symbol id="ll-audio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="wave-on" d="M15 8c2 2 2 6 0 8m3-11c4 4 4 10 0 14"/><path class="wave-off" d="m16 9 5 6m0-6-5 6"/></g></symbol>
+    <symbol id="ll-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="ll-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+  </svg>
+  <div class="ll-telegraph"><div class="ll-wrap"><span><i></i> VALLEY OFFICE <b>/</b> SERVICE OPERATING</span><span class="ll-telegraph-mid">AN INDEPENDENT MOUNTAIN RAILWAY</span><button class="ll-sound" type="button" aria-label="Turn railway sound on" aria-pressed="false"><svg><use href="#ll-audio"></use></svg><span>Sound off</span></button></div></div>
+  <header class="ll-header">
+    <div class="ll-wrap ll-head-row">
+      <a class="ll-brand" href="#top" aria-label="The Larkspur Line home"><svg aria-hidden="true"><use href="#ll-wheel"></use></svg><span>The Larkspur Line<small>Alpine Railway Co.</small></span></a>
+      <nav class="ll-nav" aria-label="Main navigation"><a href="#route">The route</a><a href="#onboard">On board</a><a href="#timetable">Timetable</a></nav>
+      <div class="ll-header-actions"><button class="ll-sound ll-scrollsound" type="button" aria-label="Turn railway sound on" aria-pressed="false"><svg><use href="#ll-audio"></use></svg><span class="ll-sr-only">Sound off</span></button><button type="button" class="ll-office-link" data-office="ticket"><svg aria-hidden="true"><use href="#ll-ticket"></use></svg><span>Ticket office</span></button><button type="button" class="ll-menu" aria-label="Open navigation" aria-expanded="false" aria-controls="ll-popnav"><span></span><span></span></button><button class="ll-language" type="button" data-language lang="en">English</button></div>
+    </div>
+    <div id="ll-popnav" class="ll-popnav" hidden><nav aria-label="Journey menu"><a href="#route">The route</a><a href="#onboard">Life on board</a><a href="#timetable">Timetable</a><button data-office="journal">Travel journal</button><button class="ll-sound" type="button" aria-label="Turn railway sound on" aria-pressed="false"><svg><use href="#ll-audio"></use></svg><span>Sound off</span></button></nav></div>
+    <div class="ll-distance" aria-hidden="true"></div>
+  </header>
+  <main id="main">
+    <section class="ll-hero" aria-labelledby="hero-title">
+      <div class="ll-wrap ll-hero-grid">
+        <div class="ll-intro">
+          <p class="ll-edition"><span></span> The alpine sleeper</p>
+          <h1 id="hero-title">Take the<br>long way<span>.</span></h1>
+          <p class="ll-deck">A private berth, a mountain supper, and a waking view of Bellweather. Cross the high country the way it was meant to be seen.</p>
+          <div class="ll-hero-actions"><button type="button" class="ll-reserve" data-office="ticket"><svg aria-hidden="true"><use href="#ll-ticket"></use></svg> Reserve a berth</button><a class="ll-route-link" href="#route">Explore the route <svg aria-hidden="true"><use href="#ll-down"></use></svg></a></div>
+          <div class="ll-facts"><div><strong>106</strong><span>Scenic miles</span></div><div><strong>3</strong><span>Mountain towns</span></div><div><strong>1</strong><span>Night on board</span></div></div>
+        </div>
+        <figure class="ll-art">
+          <button class="ll-print" type="button" aria-pressed="false" aria-label="Turn over the Bellweather travel print">
+            <span class="ll-print-front">
+              <img src="assets/poster.webp" alt="Vintage illustrated railway print of a green locomotive crossing a high alpine valley." fetchpriority="high" width="1000" height="1250">
+              <span class="ll-plate-top"><span class="ll-plate-line"></span> The Larkspur Line <span class="ll-plate-line"></span></span>
+              <span class="ll-plate-base"><span>THE HIGH COUNTRY BY RAIL</span><b>Bellweather</b><small>VALEWICK &nbsp;—&nbsp; ALDER FELL &nbsp;—&nbsp; BELLWEATHER</small></span>
+            </span>
+            <span class="ll-print-back" aria-hidden="true" hidden><span class="ll-backhead">The railway print room</span><span class="ll-postmark">VALEWICK<br>17·15<br>R.P.O.</span><b>Dear M.,</b><em>Saw a stag above the viaduct. By the time I found my pencil, the whole valley had gone by.</em><em>Keep the window seat for me.</em><span class="ll-backsign">Evelyn</span><span class="ll-backfoot">Passenger correspondence · Plate 04</span></span>
+          </button>
+          <figcaption><span><b>PL. 04</b> &nbsp; Bellweather, by rail</span><button type="button" class="ll-turn"><span aria-hidden="true">↻</span> <span id="ll-turn-label">View reverse</span></button></figcaption>
+        </figure>
+      </div>
+      <div class="ll-hero-foot"><div class="ll-wrap"><span class="ll-foot-brand"><span class="ll-flower">✳</span> From the valley to the high country</span><span class="ll-mileprint">PASSENGER FIELD GUIDE &nbsp; / &nbsp; ED. 04</span></div></div>
+    </section>
+    <!-- JOURNEY -->
+    <!-- NIGHT -->
+  </main>
+  <footer class="ll-footer"><div class="ll-wrap"><a class="ll-brand" href="#top"><svg aria-hidden="true"><use href="#ll-wheel"></use></svg><span>The Larkspur Line<small>Alpine Railway Co.</small></span></a><p>Passenger service · Est. 1932</p><button data-office="journal">Open travel journal</button><button type="button" class="ll-sound" aria-label="Turn railway sound on" aria-pressed="false"><svg><use href="#ll-audio"></use></svg><span>Sound off</span></button><a href="#top">Back to daylight ↑</a></div></footer>
+  <dialog class="ll-counter" id="ll-counter" aria-labelledby="ll-counter-title">
+    <div class="ll-counter-head"><span>VALEWICK &nbsp;/&nbsp; PASSENGER SERVICES</span><button type="button" class="ll-language" data-language lang="en">English</button><button class="ll-close" type="button" aria-label="Close ticket office">×</button></div>
+    <div class="ll-counter-body">
+      <svg class="ll-counter-logo" aria-hidden="true"><use href="#ll-wheel"></use></svg><h2 id="ll-counter-title">Ticket office</h2>
+      <div class="ll-office-tabs" aria-label="Office sections"><button data-pane="ticket" aria-pressed="true">Your passage</button><button data-pane="journal" aria-pressed="false">Travel journal</button></div>
+      <div id="ll-ticket-pane">
+        <form id="ll-reservation">
+          <p>Reserve a place on the evening train from Valewick. Your ticket stays in this browser.</p>
+          <label>Passenger name <small>(a nickname will do)</small><input name="name" maxlength="32" placeholder="Traveller" autocomplete="off"></label>
+          <div class="ll-form-row"><label>Accommodation<select name="cabin"><option value="Window berth">Window berth</option><option value="Lower berth">Lower berth</option><option value="Private compartment">Private compartment</option></select></label><label>Party<select name="guests"><option value="1">1 passenger</option><option value="2">2 passengers</option></select></label></div>
+          <label>Departure<select name="day"><option value="Friday service">Friday service</option><option value="Saturday service">Saturday service</option><option value="Sunday service">Sunday service</option></select></label>
+          <button class="ll-reserve" type="submit"><svg aria-hidden="true"><use href="#ll-ticket"></use></svg>Issue my ticket</button>
+        </form>
+        <div id="ll-issued" hidden><div class="ll-issued-card"><span>THE LARKSPUR LINE &nbsp; / &nbsp; LL–0417</span><strong>Valewick <i>to</i> Bellweather</strong><hr><p id="ll-ticket-name" data-verbatim></p><small id="ll-ticket-details"></small><div><b>DEP. 17:15</b><b>ARR. 07:46 +1</b></div></div><p class="ll-issued-note">Your passage is reserved. The guard will have a copy.</p><button class="ll-text-button" id="ll-amend" type="button">Amend reservation</button></div>
+      </div>
+      <div id="ll-journal-pane" hidden><p id="ll-journal-lede"></p><ol id="ll-journal-entries"></ol></div>
+    </div>
+  </dialog>
+  <div id="ll-status" class="ll-sr-only" role="status"></div>
+</body>
+</html>

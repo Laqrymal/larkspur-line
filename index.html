@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173e34">
+  <meta name="description" content="Travel the Larkspur Line, an independent alpine railway between Valewick and Bellweather. Explore the route and reserve your passage.">
+  <title>The Larkspur Line — Alpine Railway Company</title>
+  <link rel="icon" href="assets/emblem.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/InstrumentSerif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="railway.css">
+  <link rel="stylesheet" href="journey.css">
+  <link rel="stylesheet" href="night.css">
+  <script defer src="zh-hant.js"></script>
+  <script defer src="language.js"></script>
+  <script defer src="railway.js"></script>
+  <script defer src="journey.js"></script>
+  <script defer src="night.js"></script>
+</head>
+<body id="top">
+  <a class="ll-skip" href="#main">Skip to main content</a>
+  <svg class="ll-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="ll-wheel" viewBox="0 0 82 46">
+      <g fill="currentColor"><path d="M0 7h30l6 5H6zM6 15h26l3 4H12zM13 22h19l3 4H19zM82 7H52l-6 5h30zM76 15H50l-3 4h23zM69 22H50l-3 4h16z"/></g>
+      <g fill="none" stroke="currentColor"><circle cx="41" cy="22" r="15" stroke-width="3"/><circle cx="41" cy="22" r="11" stroke-width="1.5"/><path d="M41 12v20m-9-10h18m-15-7 13 14m0-14-14 14" stroke-width="1.6"/><path d="m29 40 5-5m19 5-5-5m-20 7h26" stroke-width="2"/></g>
+      <circle cx="41" cy="22" r="3.5" fill="currentColor"/>
+    </symbol>
+    <symbol id="ll-ticket" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55" d="M3 6h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4zM15.5 7.5v1m0 3v1m0 3v1"/></symbol>
+    <symbol id="ll-audio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="wave-on" d="M15 8c2 2 2 6 0 8m3-11c4 4 4 10 0 14"/><path class="wave-off" d="m16 9 5 6m0-6-5 6"/></g></symbol>
+    <symbol id="ll-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="ll-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+  </svg>
+  <div class="ll-telegraph"><div class="ll-wrap"><span><i></i> VALLEY OFFICE <b>/</b> SERVICE OPERATING</span><span class="ll-telegraph-mid">AN INDEPENDENT MOUNTAIN RAILWAY</span><button class="ll-sound" type="button" aria-label="Turn railway sound on" aria-pressed="false"><svg><use href="#ll-audio"></use></svg><span>Sound off</span></button></div></div>
+  <header class="ll-header">
+    <div class="ll-wrap ll-head-row">
+      <a class="ll-brand" href="#top" aria-label="The Larkspur Line home"><svg aria-hidden="true"><use href="#ll-wheel"></use></svg><span>The Larkspur Line<small>Alpine Railway Co.</small></span></a>
+      <nav class="ll-nav" aria-label="Main navigation"><a href="#route">The route</a><a href="#onboard">On board</a><a href="#timetable">Timetable</a></nav>
+      <div class="ll-header-actions"><button class="ll-sound ll-scrollsound" type="button" aria-label="Turn railway sound on" aria-pressed="false"><svg><use href="#ll-audio"></use></svg><span class="ll-sr-only">Sound off</span></button><button type="button" class="ll-office-link" data-office="ticket"><svg aria-hidden="true"><use href="#ll-ticket"></use></svg><span>Ticket office</span></button><button type="button" class="ll-menu" aria-label="Open navigation" aria-expanded="false" aria-controls="ll-popnav"><span></span><span></span></button><button class="ll-language" type="button" data-language lang="en">English</button></div>
+    </div>
+    <div id="ll-popnav" class="ll-popnav" hidden><nav aria-label="Journey menu"><a href="#route">The route</a><a href="#onboard">Life on board</a><a href="#timetable">Timetable</a><button data-office="journal">Travel journal</button><button class="ll-sound" type="button" aria-label="Turn railway sound on" aria-pressed="false"><svg><use href="#ll-audio"></use></svg><span>Sound off</span></button></nav></div>
+    <div class="ll-distance" aria-hidden="true"></div>
+  </header>
+  <main id="main">
+    <section class="ll-hero" aria-labelledby="hero-title">
+      <div class="ll-wrap ll-hero-grid">
+        <div class="ll-intro">
+          <p class="ll-edition"><span></span> The alpine sleeper</p>
+          <h1 id="hero-title">Take the<br>long way<span>.</span></h1>
+          <p class="ll-deck">A private berth, a mountain supper, and a waking view of Bellweather. Cross the high country the way it was meant to be seen.</p>
+          <div class="ll-hero-actions"><button type="button" class="ll-reserve" data-office="ticket"><svg aria-hidden="true"><use href="#ll-ticket"></use></svg> Reserve a berth</button><a class="ll-route-link" href="#route">Explore the route <svg aria-hidden="true"><use href="#ll-down"></use></svg></a></div>
+          <div class="ll-facts"><div><strong>106</strong><span>Scenic miles</span></div><div><strong>3</strong><span>Mountain towns</span></div><div><strong>1</strong><span>Night on board</span></div></div>
+        </div>
+        <figure class="ll-art">
+          <button class="ll-print" type="button" aria-pressed="false" aria-label="Turn over the Bellweather travel print">
+            <span class="ll-print-front">
+              <img src="assets/poster.webp" alt="Vintage illustrated railway print of a green locomotive crossing a high alpine valley." fetchpriority="high" width="1000" height="1250">
+              <span class="ll-plate-top"><span class="ll-plate-line"></span> The Larkspur Line <span class="ll-plate-line"></span></span>
+              <span class="ll-plate-base"><span>THE HIGH COUNTRY BY RAIL</span><b>Bellweather</b><small>VALEWICK &nbsp;—&nbsp; ALDER FELL &nbsp;—&nbsp; BELLWEATHER</small></span>
+            </span>
+            <span class="ll-print-back" aria-hidden="true" hidden><span class="ll-backhead">The railway print room</span><span class="ll-postmark">VALEWICK<br>17·15<br>R.P.O.</span><b>Dear M.,</b><em>Saw a stag above the viaduct. By the time I found my pencil, the whole valley had gone by.</em><em>Keep the window seat for me.</em><span class="ll-backsign">Evelyn</span><span class="ll-backfoot">Passenger correspondence · Plate 04</span></span>
+          </button>
+          <figcaption><span><b>PL. 04</b> &nbsp; Bellweather, by rail</span><button type="button" class="ll-turn"><span aria-hidden="true">↻</span> <span id="ll-turn-label">View reverse</span></button></figcaption>
+        </figure>
+      </div>
+      <div class="ll-hero-foot"><div class="ll-wrap"><span class="ll-foot-brand"><span class="ll-flower">✳</span> From the valley to the high country</span><span class="ll-mileprint">PASSENGER FIELD GUIDE &nbsp; / &nbsp; ED. 04</span></div></div>
+    </section>
+    <section id="route" class="jl-chapter jl-route" aria-labelledby="jl-route-heading">
+  <div class="jl-wrap">
+    <header class="jl-intro">
+      <div><p class="jl-folio">The route guide <span>／</span> Plate I</p><h2 id="jl-route-heading">Between the peaks.</h2></div>
+      <p>From the orchard terraces to the high country, three little stations make a journey of their own. Pick a stop to see what lies along the line.</p>
+    </header>
+    <div class="jl-map-frame">
+      <div class="jl-map" aria-label="Route map with three selectable stations">
+        <canvas class="jl-map-canvas" aria-hidden="true"></canvas>
+        <div class="jl-compass" aria-hidden="true"><b>N</b><i></i></div>
+        <button type="button" class="jl-pin jl-valewick" data-jl-stop="0" aria-pressed="true"><i></i><span>Valewick</span></button>
+        <button type="button" class="jl-pin jl-alder" data-jl-stop="1" aria-pressed="false"><i></i><span>Alder Fell</span></button>
+        <button type="button" class="jl-pin jl-bell" data-jl-stop="2" aria-pressed="false"><i></i><span>Bellweather</span></button>
+        <div class="jl-map-scale" aria-hidden="true"><i></i>0 &nbsp; &nbsp; &nbsp; 20 mi</div>
+        <div class="jl-survey" aria-hidden="true">SURVEY OFFICE &nbsp; / &nbsp; SHEET 28</div>
+      </div>
+      <div class="jl-map-key"><span><i></i> Passenger line</span><span>Passengers’ pocket map · Not to scale</span></div>
+    </div>
+    <div class="jl-stop-card" aria-live="polite" aria-atomic="true">
+      <div class="jl-stamp" aria-hidden="true" data-jl-station-stamp="V"><span>LINE POST</span><b>VW</b><small>VALEWICK</small></div>
+      <div class="jl-stop-copy"><p class="jl-label jl-stop-position">Station I · Valley terminus</p><h3 class="jl-stop-name">Valewick</h3><p class="jl-stop-story">Come early for the orchard market. The baker on Station Road wraps two plum buns in paper for the price of one before the morning train.</p></div>
+      <dl class="jl-stop-facts"><div><dt>Distance</dt><dd class="jl-stop-distance">Mile 0</dd></div><div><dt>Elevation</dt><dd class="jl-stop-height">1,284 ft</dd></div></dl>
+    </div>
+  </div>
+</section>
+
+<section id="onboard" class="jl-chapter jl-onboard" aria-labelledby="jl-cabin-heading">
+  <div class="jl-wrap">
+    <header class="jl-intro">
+      <div><p class="jl-folio">Aboard the train <span>／</span> Plate II</p><h2 id="jl-cabin-heading">Rooms with a view.</h2></div>
+      <p>Walnut, brass, and a window that opens with a good, solid click. Find your favourite corner of the carriage.</p>
+    </header>
+    <div class="jl-car-layout">
+      <div class="jl-cutaway" data-jl-room="parlour" role="img" aria-label="Illustrated cutaway of a walnut railway parlour with two upholstered seats, an alpine window and a shaded table lamp">
+        <div class="jl-car-shell"><div class="jl-car-roof"></div><div class="jl-car-wood"></div>
+          <div class="jl-car-rack"><i></i><b></b></div>
+          <div class="jl-car-window"><div class="jl-glass-land"></div><div class="jl-glass-track"></div><div class="jl-glass-shade"></div><i></i><b></b></div>
+          <div class="jl-car-curtain jl-curtain-left"></div><div class="jl-car-curtain jl-curtain-right"></div>
+          <div class="jl-car-seat jl-seat-left"><i></i><b></b></div><div class="jl-car-seat jl-seat-right"><i></i><b></b></div>
+          <div class="jl-car-bed"><i></i></div>
+          <div class="jl-car-table"><i></i></div><div class="jl-car-lamp"><i></i></div><div class="jl-car-cups"></div>
+        </div>
+        <span class="jl-figure-caption" aria-hidden="true">Fig. 1 &nbsp; / &nbsp; The day parlour</span>
+      </div>
+      <div class="jl-cabin-menu">
+        <div class="jl-room-options" role="group" aria-label="Explore accommodation">
+          <button type="button" data-jl-room-choice="parlour" aria-pressed="true"><span>The day parlour</span><i aria-hidden="true">01</i></button>
+          <button type="button" data-jl-room-choice="dining" aria-pressed="false"><span>The dining car</span><i aria-hidden="true">02</i></button>
+          <button type="button" data-jl-room-choice="sleeper" aria-pressed="false"><span>The night sleeper</span><i aria-hidden="true">03</i></button>
+        </div>
+        <div class="jl-room-detail" aria-live="polite" aria-atomic="true"><p class="jl-label jl-room-label">Carriage 02 · Open saloon</p><h3 class="jl-room-title">A seat for the scenery.</h3><p class="jl-room-text">Deep wool upholstery, a reading lamp, and a folding table just wide enough for a map and two cups of tea.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ll-post" id="post-office" aria-labelledby="ll-post-title">
+  <div class="ll-wrap ll-post-grid">
+    <div class="ll-post-copy"><span class="ll-post-frank" aria-hidden="true">R·P·O</span><p class="ll-edition"><span></span> Railway post office</p><h2 id="ll-post-title">A line from <br>the line.</h2><p>Between stations, the porter collects postcards from the brass slot by the dining car. Postage is included with your passage.</p></div>
+    <div class="ll-card-wrap"><form class="ll-postcard" id="ll-post-form"><div class="ll-post-heading">Post Card<span>Correspondence of the Larkspur Line</span></div><div class="ll-card-stamp" aria-hidden="true">RAIL MAIL<br>3d</div>
+      <div class="ll-post-fields"><label for="ll-letter-to">Deliver to</label><select id="ll-letter-to"><option value="self">Myself, on arrival</option><option value="next">The next window passenger</option><option value="porter">The Bellweather porter</option></select>
+      <label for="ll-letter-message">A line to remember</label><select id="ll-letter-message"><option value="window" data-original="Keep the window seat for me.">Keep the window seat for me.</option><option value="trees" data-original="The trees look different from here.">The trees look different from here.</option><option value="light" data-original="Leave a light on at the station.">Leave a light on at the station.</option></select></div>
+      <button type="submit" class="ll-ink-button">Post this card <span aria-hidden="true">↗</span></button></form>
+      <div class="ll-postcard ll-post-receipt" id="ll-post-receipt" hidden><div class="ll-post-heading">Posted<span>Travelling post office · Dining car</span></div><div class="ll-card-stamp" aria-hidden="true">ALDER FELL<br>18·27</div><p class="ll-sent-line"></p><p class="ll-sent-dest"></p><small>The porter has emptied the box. Keep this counterfoil until morning.</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="timetable" class="jl-chapter jl-ledger" aria-labelledby="jl-time-heading">
+  <div class="jl-wrap">
+    <header class="jl-intro">
+      <div><p class="jl-folio">Stationmaster’s office <span>／</span> Plate III</p><h2 id="jl-time-heading">The last service.</h2></div>
+      <p>The public timetable ends at Bellweather. A second sheet is usually tucked underneath. The stationmaster asks that you leave them together.</p>
+    </header>
+    <div class="jl-book">
+      <div class="jl-book-spine" aria-hidden="true"></div>
+      <div class="jl-sheet" data-jl-carbon="false">
+        <div class="jl-sheet-head"><span class="jl-form">Traffic Department / Form 7b</span><span class="jl-sheet-number">Passenger copy</span></div>
+        <div class="jl-sheet-title"><h3>Evening passenger services</h3><span class="jl-print-mark" aria-hidden="true">LL</span></div>
+        <div class="jl-direction" role="group" aria-label="Timetable direction"><button type="button" data-jl-direction="out" aria-pressed="true">Up the line</button><button type="button" data-jl-direction="back" aria-pressed="false">Down the line</button></div>
+        <table class="jl-table"><caption class="jl-sr">Evening passenger services by station</caption><thead><tr><th scope="col">Station</th><th scope="col">Arrives</th><th scope="col">Departs</th><th scope="col">Plat.</th></tr></thead>
+          <tbody class="jl-departures"><tr><th scope="row">Valewick</th><td>—</td><td>17:15</td><td>2</td></tr><tr><th scope="row">Alder Fell</th><td>18:22</td><td>18:27</td><td>1</td></tr><tr><th scope="row">Bellweather</th><td>07:46¹</td><td>—</td><td>3</td></tr></tbody>
+        </table>
+        <div class="jl-clerk"><span class="jl-ledger-note" aria-live="polite">¹ Next morning. The sleeper stands overnight at High Siding.</span><span class="jl-clerk-sign" aria-hidden="true">E. Vale</span></div>
+        <button type="button" class="jl-carbon-button" aria-pressed="false"><span class="jl-paper-icon" aria-hidden="true"></span><span class="jl-flip-label">Lift the top sheet</span></button>
+      </div>
+    </div>
+    <aside class="jl-pencil"><span aria-hidden="true">✎</span> If the times disagree, take the printed sheet. Not the blue one.</aside>
+  </div>
+</section>
+
+<section id="observatory" class="jl-chapter jl-night" aria-labelledby="jl-observe-heading">
+  <div class="jl-wrap">
+    <header class="jl-intro">
+      <div><p class="jl-folio">The observation car <span>／</span> Plate IV</p><h2 id="jl-observe-heading">Beyond Bellweather.</h2></div>
+      <p>At 19:46 you pass a sign for Bellweather, twelve hours before your arrival is due. Beyond it there should be nothing but trees.</p>
+    </header>
+    <div class="jl-watch-track">
+      <div class="jl-watch">
+        <div class="jl-night-window" data-jl-exposure="0" role="img" aria-label="Dusk beyond the observation car window">
+          <div class="jl-night-scenery"></div><div class="jl-night-station"></div><div class="jl-night-veil"></div>
+          <div class="jl-opposite-car"><div><i></i><i></i><i class="jl-occupied"><b></b></i><i></i><i></i></div></div>
+          <div class="jl-night-glass"></div><div class="jl-night-mullion"></div><div class="jl-night-blind"></div><div class="jl-night-corners"></div>
+          <span class="jl-window-etch" aria-hidden="true">L. L. &amp; R. Co. &nbsp; / &nbsp; 1932</span>
+        </div>
+        <div class="jl-watch-console">
+          <div class="jl-window-reading" aria-live="polite" aria-atomic="true"><p class="jl-label jl-watch-time">19:49 &nbsp; / &nbsp; Mile 108</p><p class="jl-watch-caption">The lamps slip past, one by one.</p></div>
+          <div class="jl-watch-controls"><label for="jl-exposure">Trace the passing view</label><input id="jl-exposure" type="range" min="0" max="3" step="1" value="0" aria-valuetext="19:49, the last of the valley lights"><button type="button" class="jl-draw-blind" aria-pressed="false">Lower the blind</button></div>
+        </div>
+      </div>
+    </div>
+    <div class="jl-night-end"><p>Then comes the sound of a ticket being punched.<br>From the other side of the glass.</p><a href="#sorting">Follow the sound <span aria-hidden="true">↓</span></a></div>
+  </div>
+</section>
+
+<section id="sorting" class="ll-dead" aria-labelledby="ll-dead-title">
+  <div class="ll-wrap ll-dead-grid">
+    <div><p class="ll-dead-label">Sorting office &nbsp; / &nbsp; 01:06</p><h2 id="ll-dead-title">Return to sender.</h2><p>The sound under the compartment door is paper, not footsteps. The handwriting on the envelope is yours.</p><button class="ll-dead-btn" id="ll-open-mail" type="button" aria-expanded="false" aria-controls="ll-dead-card">Open the envelope <span aria-hidden="true">↗</span></button></div>
+    <div class="ll-envelope" id="ll-dead-card"><div class="ll-envelope-face"><span class="ll-frank">BELLWEATHER<br>R.P.O.<br>07·46</span><span class="ll-mail-address">To the occupant<br>of the window seat.</span><span class="ll-envelope-type">Undelivered &nbsp; / &nbsp; First attempt</span></div><div class="ll-letter-inside" hidden><small>RECEIVED AT THE OTHER TERMINUS</small><p id="ll-return-quote"></p><p id="ll-return-answer"></p><span>— The night porter</span></div></div>
+  </div>
+</section>
+
+    <section id="signals" class="nl-section nl-signals" aria-labelledby="nl-radio-title">
+  <div class="nl-width">
+    <div class="nl-stationline"><span>Beyond Bellweather</span><span>Signal cabin B</span></div>
+    <div class="nl-radio-layout">
+      <div class="nl-intro">
+        <p class="nl-kicker"><i class="nl-beacon" aria-hidden="true"></i> Night working</p>
+        <h2 class="nl-heading" id="nl-radio-title">Someone is<br>on the wire.</h2>
+        <p>The attendant has left his receiver on the table. Through the speaker comes the soft clink of teaspoons. The dining car closed three hours ago.</p>
+        <p class="nl-handnote">If both trains call, let the second one speak first.</p>
+      </div>
+      <div>
+        <div class="nl-radio" role="group" aria-label="Signal cabin medium-wave receiver">
+          <i class="nl-screw nl-screw-tl" aria-hidden="true"></i><i class="nl-screw nl-screw-tr" aria-hidden="true"></i><i class="nl-screw nl-screw-bl" aria-hidden="true"></i><i class="nl-screw nl-screw-br" aria-hidden="true"></i>
+          <div class="nl-radio-brand"><span>Line receiver</span><b>L · L</b><span>Series IV</span></div>
+          <div class="nl-radio-dial" aria-hidden="true">
+            <div class="nl-dial-numbers"><span>700</span><span>800</span><span>900</span><span>1000</span><span>1100</span><span>1200</span></div>
+            <div class="nl-dial-ticks"></div><i class="nl-needle"></i>
+          </div>
+          <div class="nl-radio-deck">
+            <div class="nl-speaker" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="nl-radio-knob" aria-hidden="true"><i></i></div>
+          </div>
+          <div class="nl-tuner">
+            <label for="nl-frequency">Tune receiver</label><output id="nl-frequency-out" for="nl-frequency">760 kHz</output>
+            <input id="nl-frequency" type="range" min="700" max="1200" step="10" value="760" aria-describedby="nl-radio-instruction">
+          </div>
+        </div>
+        <div class="nl-receiver-notes"><p id="nl-radio-instruction" class="nl-desk-hint">Slide the dial, or set it to a pencilled frequency.</p><button class="ll-sound nl-receiver-audio" type="button" aria-pressed="false" aria-label="Turn railway sound on"><svg aria-hidden="true"><use href="#ll-audio"></use></svg><span>Sound off</span></button></div>
+        <div class="nl-presets" role="group" aria-label="Frequencies in the attendant's notebook">
+          <button type="button" data-nl-freq="810">810 kHz</button><button type="button" data-nl-freq="930">930 kHz</button><button type="button" data-nl-freq="1110">1110 kHz</button>
+        </div>
+      </div>
+    </div>
+    <div class="nl-radio-message" role="status" aria-live="polite" aria-atomic="true"><span id="nl-channel">Open channel</span><p id="nl-transmission">A low hiss. Somewhere beneath it, a spoon goes round and round a cup.</p></div>
+  </div>
+</section>
+
+<section id="inspection" class="nl-section nl-inspection" aria-labelledby="nl-inspection-title">
+  <div class="nl-width">
+    <div class="nl-stationline"><span>Conductor’s office</span><span>Carriage C</span></div>
+    <div class="nl-manifest-layout">
+      <div class="nl-intro"><p class="nl-kicker">Berth inspection</p><h2 id="nl-inspection-title" class="nl-heading">One berth<br>too many.</h2><p>Four beds. Four names. A fifth cup, still hot, on the floor by the door.</p><p>Select a berth to check its ticket. There is another sheet beneath the original.</p></div>
+      <div class="nl-folio">
+        <div class="nl-ledger" id="nl-ledger">
+          <div class="nl-binder" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="nl-ledger-mark"><span>L.L.R.</span><span id="nl-copy-number">FORM 14 / ORIGINAL</span></div>
+          <h3>Sleeping-car register</h3>
+          <div class="nl-ledger-date"><span>Through service</span><span>Night inspection</span></div>
+          <div class="nl-col-labels" aria-hidden="true"><span>Berth</span><span>Ticket holder</span><span>Punch</span></div>
+          <div class="nl-rows" role="group" aria-label="Berths to inspect">
+            <button type="button" data-nl-berth="0" aria-pressed="true"><span>C / 1</span><span>A. Vale</span><i class="nl-punch" aria-hidden="true"></i></button>
+            <button type="button" data-nl-berth="1" aria-pressed="false"><span>C / 2</span><span>P. Finch</span><i class="nl-punch" aria-hidden="true"></i></button>
+            <button type="button" data-nl-berth="2" aria-pressed="false"><span>C / 3</span><span>E. Bell</span><i class="nl-punch" aria-hidden="true"></i></button>
+            <button type="button" data-nl-berth="3" aria-pressed="false"><span>C / 4</span><span data-nl-name>Unreserved</span><i class="nl-punch" aria-hidden="true"></i></button>
+          </div>
+          <div class="nl-ledger-foot"><span>Checked by</span><i>H. March</i></div>
+        </div>
+        <div class="nl-folio-controls"><button type="button" id="nl-carbon-toggle" class="nl-button" aria-pressed="false" aria-controls="nl-ledger">Lift the top sheet</button><span class="nl-copy-hint">2 sheets attached</span></div>
+      </div>
+    </div>
+    <div class="nl-inspection-note" aria-live="polite" aria-atomic="true"><span>Inspector’s pencil</span><p id="nl-berth-note">C / 1. One clean punch. A little alpine soil on the blanket.</p><button type="button" id="nl-keep-slip" class="nl-button" hidden>Pocket the duplicate slip</button></div>
+  </div>
+</section>
+
+<section id="crossing" class="nl-section nl-crossing" aria-labelledby="nl-crossing-title">
+  <div class="nl-width">
+    <div class="nl-stationline"><span>Unscheduled stop</span><span>Platform opposite</span></div>
+    <div class="nl-crossing-head"><div><p class="nl-kicker">Outside the carriage</p><h2 id="nl-crossing-title" class="nl-heading">Do not wave back.</h2></div><p>Across the rails stands another sleeper. In every lit window, someone has stopped what they were doing.</p></div>
+  </div>
+  <div class="nl-platform" id="nl-platform">
+    <div class="nl-platform-photo" aria-hidden="true"></div><div class="nl-lantern" aria-hidden="true"></div>
+    <div class="nl-viewcorners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="nl-lens-label" aria-hidden="true"><span>INSPECTION LAMP</span><b>LL / 04</b></div>
+    <button class="nl-target nl-target-near" type="button" data-nl-target="near" aria-label="Examine the near compartment"><span>01</span></button>
+    <button class="nl-target nl-target-signal" type="button" data-nl-target="signal" aria-label="Examine the red signal"><span>02</span></button>
+    <button class="nl-target nl-target-window" type="button" data-nl-target="window" aria-label="Examine the far window"><span>03</span></button>
+  </div>
+  <div class="nl-width">
+    <div class="nl-lamp-controls"><span>Aim the lantern</span><div class="nl-aim-buttons" role="group" aria-label="Lantern positions"><button type="button" data-nl-target="near" aria-pressed="false">01 &nbsp; Left</button><button type="button" data-nl-target="signal" aria-pressed="false">02 &nbsp; Middle</button><button type="button" data-nl-target="window" aria-pressed="false">03 &nbsp; Right</button></div></div>
+    <div class="nl-platform-note" aria-live="polite" aria-atomic="true"><span id="nl-object-label">From the footboard</span><p id="nl-object-detail">The station bell rings once. Not a single face turns towards it.</p></div>
+  </div>
+</section>
+
+<section id="terminus" class="nl-section nl-terminus" aria-labelledby="nl-end-title">
+  <div class="nl-film-reel">
+  <div class="nl-terminal-scene">
+    <div class="nl-terminal-still" role="img" aria-label="An impossibly tall inspector stoops under the last lamp in an empty sleeper corridor."></div>
+    <div class="nl-reverse-still" role="img" aria-label="At the compartment glass, the inspector's face presses against the wire. His long fingers lie flat on the pane."></div>
+    <div class="nl-terminal-caption"><span>Carriage C</span><span>Door at the end of the passage</span></div>
+    <div class="nl-terminal-title"><p class="nl-kicker">The last inspection</p><h2 id="nl-end-title" class="nl-heading">Tickets, please.</h2></div>
+    <div class="nl-glass-title"><p class="nl-kicker">Your compartment</p><p>There was no sound<br>between the two knocks.</p></div>
+  </div>
+  </div>
+  <div class="nl-last-car nl-width">
+    <div class="nl-final-narration"><p>You hear the ticket punch before you see his hand. A small, efficient sound, like a tooth dropping into a glass.</p><p>The man in the peaked cap turns sideways to come through your door. His shadow stays in the passage.</p><blockquote>“Just the one of you, then?”</blockquote></div>
+    <div class="nl-decision" id="nl-decision">
+      <p class="nl-kicker">At your compartment door</p>
+      <div class="nl-choices" role="group" aria-label="Answer the inspector">
+        <button type="button" data-nl-ending="fare"><span>Hand over your ticket</span><i aria-hidden="true">↗</i></button>
+        <button type="button" data-nl-ending="quiet"><span>Stay perfectly still</span><i aria-hidden="true">↗</i></button>
+        <button type="button" data-nl-ending="relief" hidden><span>Knock the guard’s reply</span><i aria-hidden="true">↗</i></button>
+      </div>
+      <p id="nl-secret-hint">Something he has not asked for might also answer him.</p>
+    </div>
+    <div class="nl-ending" id="nl-ending" hidden tabindex="-1">
+      <p class="nl-kicker" id="nl-ending-number"></p><h3 id="nl-ending-title"></h3><p id="nl-ending-line1"></p><p id="nl-ending-line2"></p>
+      <div class="nl-ending-actions"><button class="nl-button" type="button" id="nl-reconsider">Try another answer</button><button class="nl-button" type="button" id="nl-replay">Travel again from Valewick</button></div>
+    </div>
+  </div>
+  <div class="nl-end-credit"><span>The Larkspur Line</span><i aria-hidden="true"></i><span>End of service</span></div>
+</section>
+
+  </main>
+  <footer class="ll-footer"><div class="ll-wrap"><a class="ll-brand" href="#top"><svg aria-hidden="true"><use href="#ll-wheel"></use></svg><span>The Larkspur Line<small>Alpine Railway Co.</small></span></a><p>Passenger service · Est. 1932</p><button data-office="journal">Open travel journal</button><button type="button" class="ll-sound" aria-label="Turn railway sound on" aria-pressed="false"><svg><use href="#ll-audio"></use></svg><span>Sound off</span></button><a href="#top">Back to daylight ↑</a></div></footer>
+  <dialog class="ll-counter" id="ll-counter" aria-labelledby="ll-counter-title">
+    <div class="ll-counter-head"><span>VALEWICK &nbsp;/&nbsp; PASSENGER SERVICES</span><button type="button" class="ll-language" data-language lang="en">English</button><button class="ll-close" type="button" aria-label="Close ticket office">×</button></div>
+    <div class="ll-counter-body">
+      <svg class="ll-counter-logo" aria-hidden="true"><use href="#ll-wheel"></use></svg><h2 id="ll-counter-title">Ticket office</h2>
+      <div class="ll-office-tabs" aria-label="Office sections"><button data-pane="ticket" aria-pressed="true">Your passage</button><button data-pane="journal" aria-pressed="false">Travel journal</button></div>
+      <div id="ll-ticket-pane">
+        <form id="ll-reservation">
+          <p>Reserve a place on the evening train from Valewick. Your ticket stays in this browser.</p>
+          <label>Passenger name <small>(a nickname will do)</small><input name="name" maxlength="32" placeholder="Traveller" autocomplete="off"></label>
+          <div class="ll-form-row"><label>Accommodation<select name="cabin"><option value="Window berth">Window berth</option><option value="Lower berth">Lower berth</option><option value="Private compartment">Private compartment</option></select></label><label>Party<select name="guests"><option value="1">1 passenger</option><option value="2">2 passengers</option></select></label></div>
+          <label>Departure<select name="day"><option value="Friday service">Friday service</option><option value="Saturday service">Saturday service</option><option value="Sunday service">Sunday service</option></select></label>
+          <button class="ll-reserve" type="submit"><svg aria-hidden="true"><use href="#ll-ticket"></use></svg>Issue my ticket</button>
+        </form>
+        <div id="ll-issued" hidden><div class="ll-issued-card"><span>THE LARKSPUR LINE &nbsp; / &nbsp; LL–0417</span><strong>Valewick <i>to</i> Bellweather</strong><hr><p id="ll-ticket-name" data-verbatim></p><small id="ll-ticket-details"></small><div><b>DEP. 17:15</b><b>ARR. 07:46 +1</b></div></div><p class="ll-issued-note">Your passage is reserved. The guard will have a copy.</p><button class="ll-text-button" id="ll-amend" type="button">Amend reservation</button></div>
+      </div>
+      <div id="ll-journal-pane" hidden><p id="ll-journal-lede"></p><ol id="ll-journal-entries"></ol></div>
+    </div>
+  </dialog>
+  <div id="ll-status" class="ll-sr-only" role="status"></div>
+</body>
+</html>
