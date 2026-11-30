@@ -171,13 +171,13 @@ body:has(.ll-counter[open]){overflow:hidden}
 .wave-on{display:var(--ll-on,none)}.wave-off{display:var(--ll-off,inline)}
 .ll-language{min-height:36px;background:transparent;color:inherit;border:1px solid currentColor;border-radius:3px;padding:5px 9px;font:600 12px/1.25 var(--sans);white-space:nowrap}
 .ll-counter-head .ll-language{margin-left:auto;margin-right:12px}
-html:lang(zh-Hant){--serif:"Songti TC","Noto Serif CJK TC","PMingLiU",serif;--sans:"PingFang TC","Microsoft JhengHei",sans-serif;--mono:"Courier New","PingFang TC",monospace}
-html:lang(zh-Hant) .ll-intro h1{font-size:clamp(75px,7.1vw,114px);line-height:1.13;letter-spacing:-.06em}
-html:lang(zh-Hant) :is(.jl-intro h2,.nl-section .nl-heading,.ll-post h2,.ll-dead h2,.ll-counter h2){line-height:1.17;letter-spacing:-.03em}
-html:lang(zh-Hant) .ll-print-back em{font-style:normal;line-height:1.55}
-html:lang(zh-Hant) .ll-plate-base b{line-height:1.25}
-html:lang(zh-Hant) .ll-intro h1 span{font-size:0}
-html:lang(zh-Hant) .ll-intro h1 span::after{content:"。";font-size:clamp(38px,4vw,65px)}
+html:lang(zh-Hans){--serif:"Songti SC","Noto Serif CJK SC","SimSun",serif;--sans:"PingFang SC","Microsoft YaHei",sans-serif;--mono:"Courier New","PingFang SC",monospace}
+html:lang(zh-Hans) .ll-intro h1{font-size:clamp(75px,7.1vw,114px);line-height:1.13;letter-spacing:-.06em}
+html:lang(zh-Hans) :is(.jl-intro h2,.nl-section .nl-heading,.ll-post h2,.ll-dead h2,.ll-counter h2){line-height:1.17;letter-spacing:-.03em}
+html:lang(zh-Hans) .ll-print-back em{font-style:normal;line-height:1.55}
+html:lang(zh-Hans) .ll-plate-base b{line-height:1.25}
+html:lang(zh-Hans) .ll-intro h1 span{font-size:0}
+html:lang(zh-Hans) .ll-intro h1 span::after{content:"。";font-size:clamp(38px,4vw,65px)}
 @media(max-width:850px){.ll-head-row{gap:10px}.ll-header-actions{gap:5px}.ll-language{font-size:11px;padding:5px 7px}}
 @media(max-width:460px){.ll-header-actions .ll-office-link span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.ll-header-actions .ll-office-link{height:36px}.ll-counter-head{letter-spacing:0;padding-inline:10px}}
 @media(max-width:360px){.ll-head-row .ll-brand>svg{display:none}.ll-head-row .ll-header-actions{gap:3px}.ll-head-row .ll-brand>span{font-size:21px}}

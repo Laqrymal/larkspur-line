@@ -3,7 +3,7 @@
 // the changed text/labels in place so switching never recreates an exhibit.
 (() => {
   const dictionary = window.LarkChinese;
-  let language = 'zh-Hant';
+  let language = 'zh-Hans';
   try { if (localStorage.getItem('larkspur.language') === 'en') language = 'en'; } catch {}
   const chinese = () => language !== 'en';
   const keyOf = value => value.trim().replace(/\s+/g, ' ');
@@ -14,11 +14,11 @@
     let result = dictionary[key];
     if (result === undefined) {
       let match;
-      if ((match = key.match(/^“(.*)”$/u))) result = '「' + lookup(match[1]) + '」';
-      else if ((match = raw.match(/^In the opposite carriage, someone answers to “(.*)” and stands\. The inspector makes room for them\. He does not make room for you\.$/u))) result = '對面車廂裏，有人應了「' + match[1] + '」這個名字，站了起來。查票員側身讓他過。沒有讓你過。';
-      else if (raw.startsWith('Passage reserved for ')) result = '已為「' + raw.slice(21) + '」留好舖位。';
+      if ((match = key.match(/^“(.*)”$/u))) result = '“' + lookup(match[1]) + '”';
+      else if ((match = raw.match(/^In the opposite carriage, someone answers to “(.*)” and stands\. The inspector makes room for them\. He does not make room for you\.$/u))) result = '对面车厢里，有人应了“' + match[1] + '”这个名字，站了起来。查票员侧身让他过。没有让你过。';
+      else if (raw.startsWith('Passage reserved for ')) result = '已为“' + raw.slice(21) + '”留好铺位。';
       else if ((match = key.match(/^(\d+) (?:kHz|kilohertz)(?:, (.+))?$/))) result = match[1] + ' 千赫' + (match[2] ? '，' + lookup(match[2]) : '');
-      else if ((match = key.match(/^([\d,]+) ft$/))) result = match[1] + ' 呎';
+      else if ((match = key.match(/^([\d,]+) ft$/))) result = match[1] + ' 英尺';
       else if ((match = key.match(/^(?:(\d+:\d+) \/ )?Mile (\d+)$/))) result = (match[1] ? match[1] + ' ／ ' : '') + '第 ' + match[2] + ' 英里';
       else if (key.includes(' · ') && key.includes(' passenger')) result = key.split(' · ').map(lookup).join(' · ');
       else {
@@ -62,18 +62,18 @@
   function refresh() {
     document.documentElement.lang = language;
     document.title = translate('The Larkspur Line — Alpine Railway Company');
-    document.querySelector('meta[name="description"]').content = chinese() ? '登上飛燕草鐵道，從谷溪穿越群山前往鐘嶺。探索沿線風景，預訂夜間臥舖。' : 'Travel the Larkspur Line, an independent alpine railway between Valewick and Bellweather. Explore the route and reserve your passage.';
+    document.querySelector('meta[name="description"]').content = chinese() ? '登上飞燕草铁道，从谷溪穿越群山前往钟岭。探索沿线风景，预订夜间卧铺。' : 'Travel the Larkspur Line, an independent alpine railway between Valewick and Bellweather. Explore the route and reserve your passage.';
     render(document.body);
     document.querySelectorAll('[data-language]').forEach(button => {
-      button.textContent = chinese() ? 'English' : '繁體中文';
-      button.lang = chinese() ? 'en' : 'zh-Hant';
-      button.setAttribute('aria-label', chinese() ? 'Switch to English' : '切換至繁體中文');
+      button.textContent = chinese() ? 'English' : '简体中文';
+      button.lang = chinese() ? 'en' : 'zh-Hans';
+      button.setAttribute('aria-label', chinese() ? 'Switch to English' : '切换至简体中文');
     });
   }
   document.querySelectorAll('[data-language]').forEach(button => button.addEventListener('click', () => {
     const anchor = document.elementFromPoint(innerWidth*.45, innerHeight*.45)?.closest('p,h1,h2,h3,figure,section');
     const top = anchor?.getBoundingClientRect().top;
-    language = chinese() ? 'en' : 'zh-Hant';
+    language = chinese() ? 'en' : 'zh-Hans';
     try { localStorage.setItem('larkspur.language',language); } catch {}
     refresh();
     if (anchor && scrollY > 100 && !document.querySelector('dialog[open]')) scrollBy(0,anchor.getBoundingClientRect().top-top);

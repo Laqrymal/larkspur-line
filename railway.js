@@ -245,7 +245,7 @@
       recording = new Audio();
       recording.volume = .64;
     }
-    recording.src = 'assets/radio-' + radioDial.value + (window.LarkLanguage.chinese() ? '-zh' : '') + '.mp3';
+    recording.src = 'assets/radio-' + radioDial.value + (window.LarkLanguage.chinese() ? '-zh-cn' : '') + '.mp3';
     recording.play().catch(() => {}); // The entire exchange remains available in print.
   }
   window.addEventListener('lark:language', () => { if (recording && !recording.paused) playRadio(); });
